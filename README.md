@@ -23,9 +23,5 @@ python -m http.server 8000
 ```
 Then open http://localhost:8000.
 
-## 💡 What I learned
-- Keeping the content in one data file, separate from the rendering code, makes the site easy to update.
-- A small site doesn't need a framework: about 200 lines of plain JavaScript and GitHub Pages are enough.
-
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)

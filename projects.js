@@ -33,7 +33,7 @@ window.PROJECTS = [
       "בגרסה מתקדמת: פירוק למיקרו-שירותים ב-Docker עם RabbitMQ ו-Saga.",
     ],
     github: "https://github.com/leahlevovitz/project_Angular",
-    links: [["גרסת המיקרו-שירותים", "https://github.com/leahlevovitz/doker_project_AI"]],
+    links: [["גרסת המיקרו-שירותים", "https://github.com/leahlevovitz/docker_project_AI"]],
     images: [
       ["img/shots/auction-gifts.png", "קטלוג המתנות בתצוגת מנהל: עריכה, מחיקה והגרלה"],
       ["img/shots/auction-winners.png", "רשימת הזוכים במתנה שהוגרלה"],
@@ -222,7 +222,7 @@ window.PROJECTS = [
       "הרשאות לפי תפקיד: מנהל ועובד.",
       "משימות עם סטטוס (חדש / בתהליך / הושלם), תאריך יעד ושיוך לחברי צוות.",
     ],
-    github: "https://github.com/leahlevovitz/project_pyton-Task-management",
+    github: "https://github.com/leahlevovitz/project_python-Task-management",
     design: "original",
     images: [
       ["img/shots/tasks-list.png", "רשימת המשימות של הצוות"],
